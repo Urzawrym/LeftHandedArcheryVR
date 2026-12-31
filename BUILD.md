@@ -18,6 +18,5 @@ The unit tests do not run Skyrim VR or prove compatibility with other
 hardware. Package only the DLL, INI and release documentation for MO2.
 PDB/import library build artifacts are not distributed in the mod archive.
 
-A license for this project's original source must be chosen by its
-maintainer before public source distribution. Third-party reference
-notices are retained separately.
+The original project source is licensed under the MIT License.
+Third-party reference notices are retained separately.
