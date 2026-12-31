@@ -1,0 +1,12 @@
+*.dll
+*.pdb
+*.lib
+*.obj
+*.o
+*.exe
+*.log
+*.zip
+.zig-cache/
+zig-cache/
+zig-out/
+build/
